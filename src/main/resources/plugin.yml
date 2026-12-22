@@ -2,6 +2,7 @@ name: NosmiGrant
 version: 1.0
 main: ru.nosmiworld.nosmigrant.NosmiGrant
 api-version: '1.21'
+depend: [Vault]
 author: NosmiWorld
 
 commands:
